@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "question": "Good morning!",
+      "answer": "Good morning, how are you?"
+    },
+    {
+      "question": "I am well.",
+      "answer": "That's good to hear! What countries' capital would you like to know?"
+    },
+    {
+      "question": "United States",
+      "answer": "Washington DC"
+    },
+    {
+      "question": "Spain",
+      "answer": "Madrid"
+    },
+    {
+      "question": "Greece",
+      "answer": "Athens"
+    },
+    {
+      "question": "Taiwan",
+      "answer": "Taipei"
+    },
+    {
+      "question": "Uganda",
+      "answer": "Kampala"
+    },
+    {
+      "question": "Yemen",
+      "answer": "Sana'a"
+    },
+    {
+      "question": "Zimbabwe",
+      "answer": "Harare"
+    },
+    {
+      "question": "Afghanistan",
+      "answer": "Kabul"
+    },
+    {
+      "question": "Austalia",
+      "answer": "Canberra"
+    },
+    {
+      "question": "Bahamas",
+      "answer": "Nassau"
+    },
+    {
+      "question": "Mali",
+      "answer": "Bamako"
+    }
+  ]
+}
